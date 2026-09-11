@@ -27,6 +27,7 @@
 * [[3D 多维协同与对比看板优化方案|Phase4-Multi-Dimension-Dashboard]]
 * [[3D 模型解算与可视化对应关系核算|Phase4-3D-Model-Verification-Report]]
 * [[3D 模型解算与对应关系修复方案|Phase4-3D-Model-Fix-Plan]]
+* [[3D 模型渲染排查与问题分析|Phase4-3D-Render-Troubleshooting]]
 * [[Agent 编码实现与验证步骤指南|Phase4-Agent-Implementation-Guide]]
 * [[快照 (Snapshot) 特征提取与标准规范|Phase4-Snapshot-Feature-Extraction]]
 * [[专题：中间排水沟自适应几何建模架构|Phase4-Topic-Central-Ditch-Modeling]]
@@ -43,6 +44,7 @@
 ### 📌 阶段 6：工程交付与自动化流水线
 * [[服务器与桌面独立GUI双模式交付架构|Phase6-Dual-Mode-Delivery-Architecture]]
 * [[GitHub 自动发布与大版本 CI-CD 流水线|Phase6-GitHub-Release-Pipeline]]
+* [[Docker 服务器版镜像构建与发布方案|Phase6-Docker-Build-Delivery]]
 * [[GitHub Wiki 体系化构建与自动化同步方案|Phase6-GitHub-Wiki-Automation-Scheme]]
 
 ### 📝 全局附录与配置资产
